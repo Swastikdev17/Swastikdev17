@@ -5,8 +5,7 @@
 🎓 Student at SOIT, RGPV Bhopal | CSEDS (Computer Science & Data Science)
 
 💻 Currently learning C  
-🚀 Interested in AI/ML  
-🎮 Gamer | Anime fan
+🚀 Interested in AI/ML 
 
 ## 🛠️ Languages & Tools
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
